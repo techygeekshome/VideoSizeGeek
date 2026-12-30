@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/VideoSizeGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/VideoSizeGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078d4)](#%EF%B8%8F-download--run)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#%EF%B8%8F-download--run) · [Features](#-what-it-does) · [Requirements](#-what-your-pc-needs) · [Build from source](#-build-from-source) · [License](#-license)
@@ -44,9 +44,9 @@ Nothing is uploaded. No account, no watermark, no file size limit of its own.
 | **Installer** *(recommended)*: Start menu entry, proper uninstall, no admin rights needed | [**VideoSizeGeekSetup.exe**](https://github.com/techygeekshome/VideoSizeGeek/releases/latest) |
 | **Portable**: one `.exe`, nothing to install | [**VideoSizeGeek-portable.exe**](https://github.com/techygeekshome/VideoSizeGeek/releases/latest) |
 
-Both files are checked against `SHA256SUMS.txt` on every release. You can also read about it on the [product page](https://techygeekshome.info/videosizegeek/).
+Both files are checked against `SHA256SUMS.txt` on every release. You can also read about it on the [product page](https://techygeekshome.info/videosizegeek/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek).
 
-> **Windows will warn you the first time.** VideoSizeGeek isn't code signed yet, so SmartScreen shows a warning on first run. Click **More info → Run anyway**. [Why that happens, and how to check the download is genuine.](https://techygeekshome.info/why-windows-warns-about-this-download/)
+> **Windows will warn you the first time.** VideoSizeGeek isn't code signed yet, so SmartScreen shows a warning on first run. Click **More info → Run anyway**. [Why that happens, and how to check the download is genuine.](https://techygeekshome.info/why-windows-warns-about-this-download/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek)
 
 ## ✨ What it does
 
@@ -83,20 +83,20 @@ VideoSizeGeek is free and always will be. If it saved you an afternoon, you can 
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/VideoSizeGeek/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/VideoSizeGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek). Pull requests are welcome.
 
 ## 📄 License
 
 VideoSizeGeek is free software, licensed under the [GNU General Public License v3.0](LICENSE). The VideoSizeGeek name, logo and TechyGeeksHome branding are not covered by that licence and remain ours.
 
-© 2026 TechyGeeksHome. The rest of the range is at [techygeekshome.info/geek-tools](https://techygeekshome.info/geek-tools/).
+© 2026 TechyGeeksHome. The rest of the range is at [techygeekshome.info/geek-tools](https://techygeekshome.info/geek-tools/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek).
 
 ---
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=videosizegeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
