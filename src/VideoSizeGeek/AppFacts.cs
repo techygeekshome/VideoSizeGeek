@@ -23,6 +23,14 @@ internal static class AppFacts
         ProductUrl = "https://techygeekshome.info/videosizegeek/",
         IconUri = "avares://VideoSizeGeek/Assets/videosizegeek.png",
         LicenceLine = "Free to use, including at work. GPL-3.0. No paid tier, ever.",
+        Guides = new[]
+        {
+            new Guide("Find a video in a Discord channel", "https://techygeekshome.info/how-to-search-for-a-video-in-a-discord-channel/"),
+            new Guide("Convert MKV to MP4", "https://techygeekshome.info/convert-mkv-to-mp4/"),
+            new Guide("Post videos to Instagram from a PC", "https://techygeekshome.info/how-to-post-photos-and-videos-to-instagram-from-a-desktop-browser-2026/"),
+            new Guide("Speed up or slow down web videos", "https://techygeekshome.info/speedgeek-free-video-speed-controller/"),
+            new Guide("Turn photos into a vertical video", "https://techygeekshome.info/reelgeek-free-photo-to-vertical-video-windows/")
+        },
         Credits = new[]
         {
             new Credit("ffmpeg", "GPL-2.0-or-later (as built for the -gpl variant)", "https://ffmpeg.org"),

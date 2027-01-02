@@ -28,18 +28,19 @@ namespace VideoSizeGeek.Core.Services;
 public static class FfmpegCatalog
 {
   /// <summary>
-  /// A specific published build, not a "latest" link. Pinned so the hash below means something.
+  /// A specific published build, not a "latest" link, from the publisher's GitHub releases: the
+    /// copies on their own site are taken down when the next version comes out. Pinned so the hash below means something.
   /// To move to a newer ffmpeg: change both of these together, never one alone.
   /// </summary>
   public const string DownloadUrl =
-    "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.2-essentials_build.zip";
+    "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip";
 
   public const string ExpectedSha256 =
-    "60f467265b1e312373dbcd92200c2618a74850f98d3d078e94296bb3fa2047ba";
+    "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd";
 
- public const long ApproxBytes = 114_768_076;
+ public const long ApproxBytes = 119_467_219;
 
-  public const string Version = "9.0.2";
+  public const string Version = "9.1";
 
   /// <summary>Where the publisher's terms and source can be read. Shown next to the button.</summary>
   public const string PublisherUrl = "https://www.gyan.dev/ffmpeg/builds/";
