@@ -66,6 +66,13 @@ Both files are checked against `SHA256SUMS.txt` on every release. You can also r
 
 HandBrake has turned this feature down twice, on the record ([issue #2483](https://github.com/HandBrake/HandBrake/issues/2483), [issue #4622](https://github.com/HandBrake/HandBrake/issues/4622)), both closed as out of scope. Every tool that does it now is a web upload competing for "shrink video to 10MB" in search results, which means sending the clip to a stranger's server to find out if it fits. VideoSizeGeek does the same arithmetic ffmpeg has always been capable of, locally, with the honesty about quality that a web tool has no reason to volunteer.
 
+## Guides and links to our website
+
+The **Guides** button lists five of our articles, and **See what's new** shows once after an update.
+The list is built in, and a page only opens in your browser when you click it. If you click a link to
+our website, the link says which app it came from, so we can count visits. It says nothing about you,
+and the app itself sends nothing.
+
 ## 🔧 Build from source
 
 Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0). The whole solution is plain `net8.0` with Avalonia, so it builds on Windows, Linux or macOS.
